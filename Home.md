@@ -3,7 +3,7 @@
 ![](https://github.com/Tangkou-xiaobawang/dada-bind/blob/main/dada%20bind/test0/icon.svg)
 
 # Instructions for use：
-![](https://github.com/Tangkou-xiaobawang/dada-bind/blob/main/dada%20bind/mu/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E0.png)
+![](https://github.com/Tangkou-xiaobawang/dada-bind/blob/main/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202024-10-16%20143317.png)
 
 ****
 [Here https://github.com/Tangkou-xiaobawang/dada-bind](https://github.com/Tangkou-xiaobawang/dada-bind)
